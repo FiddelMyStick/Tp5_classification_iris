@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797872619071,"sparkVersion":"3.5.0","uid":"VectorAssembler_3b4390b95314","paramMap":{"outputCol":"features","inputCols":["Sepall","Sepalw","Petall","Petalw"]},"defaultParamMap":{"outputCol":"VectorAssembler_3b4390b95314__output","handleInvalid":"error"}}
